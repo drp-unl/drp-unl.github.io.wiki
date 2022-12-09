@@ -5,7 +5,6 @@
 
   <div class="header">
   <h1>DRP @ UNL</h1>
-![image](https://user-images.githubusercontent.com/113717562/206721142-2e4400ec-0025-4916-ac0e-35eb6244d1de.png)
   <p> Directed Reading Program of the Mathematics Department<br>University of Nebraska-Lincoln            </p>
 </div>
 
