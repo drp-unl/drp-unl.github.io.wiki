@@ -6,11 +6,6 @@
 
 <body>
 
-  <div class="header">
-  <img style="position:absolute;right:43px;top:63px;widht:90px;height:90px;" src="assets/images/logo.svg" alt="UNL">
-  <h1>DRP @ UNL</h1>
- <p> Directed Reading Program of the Mathematics Department<br>University of Nebraska-Lincoln            </p>
-</div>
 
 <div class="card">
   <h2>For Mentees:</h2>
