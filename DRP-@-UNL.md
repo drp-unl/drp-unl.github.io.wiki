@@ -4,7 +4,6 @@
 <body>
 
   <div class="header">
-  <h1>DRP @ UNL</h1>
   <p> Directed Reading Program of the Mathematics Department<br>University of Nebraska-Lincoln            </p>
 </div>
 
