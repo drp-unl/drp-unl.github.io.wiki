@@ -1,6 +1,6 @@
 # Fall 2022
 
-## Kolton O'Neal
+### Kolton O'Neal
 
 **Mentor:** Ryan Watson
 
@@ -10,7 +10,7 @@
 
 
 
-## Dakota Andrews
+### Dakota Andrews
 
 **Mentor:** Abbey D'Ovidio
 
@@ -20,7 +20,7 @@
 
 
 
-##Justin Ho
+### Justin Ho
 
 **Mentor:** Nikola Kuzmanovski
 
