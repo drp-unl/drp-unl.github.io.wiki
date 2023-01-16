@@ -1,6 +1,4 @@
 # Fall 2022
-![](drp_fall2022.png)
-<img width="500" alt="drp_fall2022" src="https://user-images.githubusercontent.com/113717562/212730797-13f7d94e-c446-486a-8e7f-c1dff13d0fe6.png">
 
 ### Kolton O'Neal
 
@@ -28,4 +26,7 @@
 
 **Title:** Introduction to Ramsey Theory
 
+
 **Description:** This talk will provide an introduction to Ramsey Theory, including some interesting ideas that come from it and what kinds of questions it tries to solve.
+
+<img width="500" alt="drp_fall2022" src="https://user-images.githubusercontent.com/113717562/212730797-13f7d94e-c446-486a-8e7f-c1dff13d0fe6.png">
