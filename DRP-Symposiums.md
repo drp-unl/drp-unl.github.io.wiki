@@ -84,3 +84,8 @@
 **Title:** Solving 1D Differential Equations with Finite Element Analysis
 
 **Description:** The Finite Element method is one of the most common methods of numerically solving differential equations. In this talk we will describe some of the theoretical background behind the method, as well as seeing an example of it implemented in MATLAB code and the error of the approximate solution.
+
+### Group Photo
+
+<p align = "center">
+<img width = "500", alt = "drp_spring2023", scr = "https://github.com/drp-unl/drp-unl.github.io/blob/2afd3f8e9330dbab4e20632721fd1da379b86169/drpSP23.jpeg"
