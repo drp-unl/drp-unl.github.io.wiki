@@ -88,4 +88,4 @@
 ### Group Photo
 
 <p align = "center">
-<img width = "500", alt = "drp_spring2023", scr = "https://github.com/drp-unl/drp-unl.github.io/blob/2afd3f8e9330dbab4e20632721fd1da379b86169/drpSP23.jpeg">
+<img width = "500", alt = "drp_spring2023", src = "https://github.com/drp-unl/drp-unl.github.io/blob/2afd3f8e9330dbab4e20632721fd1da379b86169/drpSP23.jpeg">
