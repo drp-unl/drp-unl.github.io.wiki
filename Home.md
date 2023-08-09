@@ -41,7 +41,7 @@ The mentor gets to discuss advanced mathematics with passionate students, develo
 
 </div>
 
-<p> If you have any questions please contact one of the organizers: Molly (mcreagar2@huskers.unl.edu) or Sara (smcknight4@huskers.unl.edu)
+<p> If you have any questions please contact one of the organizers: Sara (smcknight4@huskers.unl.edu), Abbey (along19@huskers.unl.edu), or Ryan (rwatson9@huskers.unl.edu).
 </p>
 
 </body>
