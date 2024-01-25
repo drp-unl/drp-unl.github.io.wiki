@@ -18,25 +18,16 @@
 			<li style="margin-bottom:10px;">(<b>Linear Algebra and Differential Equations</b>)
 This project will focus on applied analysis and applied linear algebra, or differential equations, depending on the student’s preference.
 			</li>
-<li style="margin-bottom:10px;">(<b>Calculus to Cohomology</b>)
-How the big three of vector calculus arise from de Rham cohomology
-</li>
 <li style="margin-bottom:10px;">(<b>Numerical Differential Equations and the Finite Element Method</b>)
-In this project you will learn how to use numerics to solve PDEs
+In this project you will learn how to use numerics to solve PDEs.
 </li>
 </ul>
 
-<h3> Math Biology</h3> <hr>
-<ul>
-<li style="margin-bottom:10px;">(<b>Epidemiology and Ecology</b>)
-Two graduate students are interested in mentoring students in this field.
-</li>
-</ul>
 
-<h3> Algebra</h3> <hr>
+<h3> Topology</h3> <hr>
 <ul>
-<li style="margin-bottom:10px;">(<b>Commutative Algebra</b>)
-A general introduction to commutative algebra and ring theory.
+<li style="margin-bottom:10px;">(<b>Group Theory</b>)
+This project would give an introduction to geometric group theory.
 </li>
 </ul>
 </div>
